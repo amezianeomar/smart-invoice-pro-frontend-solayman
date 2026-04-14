@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Add this line to enable manual class-based dark mode in v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotateX(15deg) rotateY(-20deg); }
+  50% { transform: translateY(-20px) rotateX(15deg) rotateY(-20deg); }
+}
+
+@keyframes shimmer {
+  100% { transform: translateX(150%); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
